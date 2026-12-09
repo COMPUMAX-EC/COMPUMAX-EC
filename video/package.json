@@ -1,0 +1,23 @@
+{
+  "name": "darts-reel-video",
+  "private": true,
+  "description": "Emotional 9:16 Reel about two PRs merged into darts, built with Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Promo out/promo.mp4",
+    "stills": "remotion still Promo out/frame-0070.png --frame=70 && remotion still Promo out/frame-0200.png --frame=200 && remotion still Promo out/frame-0340.png --frame=340 && remotion still Promo out/frame-0480.png --frame=480 && remotion still Promo out/frame-0620.png --frame=620 && remotion still Promo out/frame-0780.png --frame=780 && remotion still Promo out/frame-0920.png --frame=920 && remotion still Promo out/frame-1080.png --frame=1080",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
