@@ -200,8 +200,8 @@ export function Promo() {
   const content = [
     <Hook />,
     <WhatIsDarts />,
-    <Fix icon="bug" color="#ff8a5b" kicker="Fix 1 · clear errors" before="A cryptic crash deep in the code" after="Now it tells you exactly what's wrong." pr={PR_ERRORS} />,
-    <Fix icon="arrows" color={SKY} kicker="Fix 2 · forecast bias" before="Only how big the error was" after="Now you see if it's too high or too low." pr={PR_BIAS} />,
+    <Fix icon="bug" color="#ff8a5b" kicker="Fix 1 · clear errors" before="A cryptic crash" after="Now it tells you exactly what's wrong." pr={PR_ERRORS} />,
+    <Fix icon="arrows" color={SKY} kicker="Fix 2 · forecast bias" before="Only the size of the error" after="Now you see if it's too high or too low." pr={PR_BIAS} />,
     <Journey />,
     <Feeling />,
     <Proud />,
